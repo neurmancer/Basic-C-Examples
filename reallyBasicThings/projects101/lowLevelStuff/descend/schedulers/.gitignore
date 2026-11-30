@@ -1,0 +1,5 @@
+# Separately maintained upstream build dependency
+/scx-c-examples/
+/scx_fifo/build/
+/scx_fifo/.tools/
+/scx_fifo/compile_commands.json

@@ -296,6 +296,9 @@
 > - A process injection demo
 > - A stage one bootloader that loads no shit
 > - [A x86_64 Bootloader that actually loads linux kernel](https://github.com/Neuro-Software-Distribution/NeurOS-Bootloader)
+> fifo experimental scheduler (it's mostly paperwork and still dunno what it does but it's there)
+> [More scheduler experiments](/reallyBasicThings/projects101/lowLevelStuff/descend/schedulers/README.md)
+
 
 ## Retro Shit
 
